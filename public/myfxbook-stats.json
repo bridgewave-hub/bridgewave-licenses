@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-29T19:18:33.059Z",
- "last_trading_day": "2026-12-29",
+ "updated": "2026-12-30T17:09:58.161Z",
+ "last_trading_day": "2026-12-30",
  "source": "https://www.myfxbook.com/portfolio/bridgewave/12266187",
  "acct": {
-  "gain": -21.73,
+  "gain": -19.96,
   "drawdown": 36.99,
-  "balance": 14399.01,
-  "monthly": -10.1,
+  "balance": 14720.97,
+  "account_balance": 14320.97,
+  "monthly": -9.1,
   "deposit": 18396.67,
   "start": "2026-10-20"
  },
  "monthly": {
   "2026-10": -7.93,
   "2026-11": -1.7,
-  "2026-12": -13.51
+  "2026-12": -11.56
  },
  "daily": [
   {
@@ -260,6 +261,12 @@
    "date": "2026-12-29",
    "profit": 417.6,
    "value": 2.99,
+   "trades": null
+  },
+  {
+   "date": "2026-12-30",
+   "profit": 321.1,
+   "value": 2.26,
    "trades": null
   }
  ]
